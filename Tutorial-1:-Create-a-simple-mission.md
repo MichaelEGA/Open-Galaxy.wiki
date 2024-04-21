@@ -1,4 +1,4 @@
-# Tutorial 1: Create A Simple Mission
+# Tutorial 1: Create a simple mission
 
 ![image12](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/e418e7ae-0b09-45e2-8a37-c1004a37c74c)
 
@@ -61,7 +61,7 @@ B. Fill in the details as follows:
   
 **Note:** The default radius of the mission area is 15000m, meaning you can input a location value between -15000 and 15000 for all three axis  
 
-### Save Your Mission
+### Save your mission
 A. Click _file_ on the main menu and then _save as_ (file -> save as)  
 ![image08](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/4131e8ac-caad-478f-abd0-a4427e73d1ce)  
   

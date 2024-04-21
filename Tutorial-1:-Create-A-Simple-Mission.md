@@ -23,7 +23,7 @@ C. Type in the name of the _campaign_ the mission is a part of. The mission will
 ![Image03](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/ab1c45d0-967b-4f68-bd0e-e1a06461705f)  
 You can add supplementary information about the campaign in the information box.  
   
-Note: If you want more than one mission to appear under a campaign simply give the mission the same campaign name.  
+**Note:** If you want more than one mission to appear under a campaign simply give the mission the same campaign name.  
 
 ### 2. Create a new location
 A. In the _Add New Event_ window select the node _create location_ and then click _add node_.  
@@ -46,7 +46,7 @@ B. Fill in the details as follows:
 - _run once:_ true (this should always be set to true for the player ship)  
 ![image07](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/be274b61-a089-4d87-9db3-49f49ca9f4b1)  
   
-Note: Only one ship should have _isAI _set to _false_. Otherwise the game becomes confused as to which ship is the player.  
+**Note:** Only one ship should have _isAI _set to _false_. Otherwise the game becomes confused as to which ship is the player.  
 
 ### Create an enemy ship
 A. In the _Add New Event_ window select the same node again _preload_loadsingleship_. 
@@ -59,7 +59,7 @@ B. Fill in the details as follows:
 - _allegiance:_ rebel (the opposite of our player craft, by default ai ships will attack enemy ships unless told not to)  
 ![image07](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/75037bc8-bc16-4336-9360-fabf935a7895)  
   
-Note: The default radius of the mission area is 15000m, meaning you can input a location value between -15000 and 15000 for all three axis  
+**Note:** The default radius of the mission area is 15000m, meaning you can input a location value between -15000 and 15000 for all three axis  
 
 ### Save Your Mission
 A. Click _file_ on the main menu and then _save as_ (file -> save as)  

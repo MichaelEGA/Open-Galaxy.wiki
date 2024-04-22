@@ -1,6 +1,6 @@
 # Welcome to the Open-Galaxy wiki!  
   
-![Screenshot (254)](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/426790db-6dc7-402f-b45b-a2709d668013)
+![Screenshot (240)](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/a863bccd-c1ae-4884-bf58-bc5dd6af1e89)  
   
 ### Mission Tutorials
   

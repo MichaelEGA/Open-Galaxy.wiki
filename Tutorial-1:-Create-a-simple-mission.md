@@ -40,7 +40,7 @@ C. Type in the name of your new location (it can be anything but we'll type in '
   
 D. Change the _start here_ drop down box so that it says _true_. This tells the game that we want the player to start in this location. This is important for when a mission contains more than one location.  
 
-### Create a player ship
+### 3. Create a player ship
 A. In the _Add New Event_ window select the node _preload_loadsingleship_. _Preload_ means that we want the game to load the ship before the mission starts, or before we enter a new location. 
   
 B. Fill in the details as follows:  
@@ -53,7 +53,7 @@ B. Fill in the details as follows:
   
 **Note:** Only one ship should have _isAI_ set to _false_. Otherwise the game becomes confused as to which ship is the player.  
 
-### Create an enemy ship
+### 4. Create an enemy ship
 A. In the _Add New Event_ window select the same node again _preload_loadsingleship_. 
   
 B. Fill in the details as follows:  
@@ -67,7 +67,7 @@ B. Fill in the details as follows:
   
 **Note:** The default radius of the mission area is 15000m, meaning you can input a location value between -15000 and 15000 for all three axis  
 
-### Save your mission
+### 5. Save your mission
 A. Click _file_ on the main menu and then _save as_ (file -> save as)  
   
 ![image08](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/4131e8ac-caad-478f-abd0-a4427e73d1ce)  

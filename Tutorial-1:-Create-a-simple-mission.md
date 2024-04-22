@@ -1,5 +1,3 @@
-# Tutorial 1: Create a simple mission
-
 ![image12](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/e418e7ae-0b09-45e2-8a37-c1004a37c74c)
 
 In this tutorial we'll create a simple mission where a tie fighter (controlled by the player) attacks the Millennium Falcon controlled by ai.

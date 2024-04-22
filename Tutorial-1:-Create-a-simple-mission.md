@@ -14,12 +14,15 @@ In this tutorial we will learn how to:
 
 ### 1. Create a new campaign
 A. In the mission editor open the _Add New Event_ Window. (Events -> Add New Event)  
+  
 ![Image01](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/b10f35b5-e6a4-4735-9ba9-0a424c881e3f)  
   
 B. In the window select the node _campaigninformation_ and then click _add node_  
+  
 ![Image02](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/a9d3b88a-b3fd-4027-b8e2-9587ba3e60af)  
   
 C. Type in the name of the _campaign_ the mission is a part of. The mission will appear under this campaign in the game's main menu when the mission is saved. For now, let's call the _campaign_ 'Mission Tutorials'.  
+  
 ![Image03](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/ab1c45d0-967b-4f68-bd0e-e1a06461705f)  
 You can add supplementary information about the campaign in the information box.  
   
@@ -29,6 +32,7 @@ You can add supplementary information about the campaign in the information box.
 A. In the _Add New Event_ window select the node _create location_ and then click _add node_.  
   
 B. If the new node is overlapping the campaign node, you can click on it with the left mouse button and drag it to a new position  
+  
 ![image04](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/b9709f12-f823-4f46-bd5f-c5c8954c11ef)  
 ![image05](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/f5c45d31-8185-4ce0-8cc4-285754856ecf)  
   
@@ -65,15 +69,19 @@ B. Fill in the details as follows:
 
 ### Save your mission
 A. Click _file_ on the main menu and then _save as_ (file -> save as)  
+  
 ![image08](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/4131e8ac-caad-478f-abd0-a4427e73d1ce)  
   
 B. Type the name of the mission. We'll just call ours 'Test Mission' and then click _Save Mission As_.  
+  
 ![image09](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/3140029e-c2c2-47b2-a5b7-2b52415c0542)  
   
 C. Click _file_ on the main menu and then _Exit To Open Galaxy_  
+  
 ![image09](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/61fb1335-1684-4f59-bce5-62ede8bc2139)  
   
 D. Your campaign and mission should appear on the main screen ready to play. Have fun!  
+  
 ![Image11](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/4657bc3d-f84d-40c0-a3bc-2e8d033cce35)  
 
 

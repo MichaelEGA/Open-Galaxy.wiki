@@ -46,7 +46,7 @@ B. Fill in the details as follows:
 - _run once:_ true (this should always be set to true for the player ship)  
 ![image07](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/be274b61-a089-4d87-9db3-49f49ca9f4b1)  
   
-**Note:** Only one ship should have _isAI _set to _false_. Otherwise the game becomes confused as to which ship is the player.  
+**Note:** Only one ship should have _isAI_ set to _false_. Otherwise the game becomes confused as to which ship is the player.  
 
 ### Create an enemy ship
 A. In the _Add New Event_ window select the same node again _preload_loadsingleship_. 

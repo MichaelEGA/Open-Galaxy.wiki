@@ -47,7 +47,7 @@ B. Fill in the details as follows:
 - _laser color:_ green (because Tie Fighters have green lasers)  
 - _run once:_ true (this should always be set to true for the player ship)  
   
-![image07](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/be274b61-a089-4d87-9db3-49f49ca9f4b1)  
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/4785b9d2-b771-4038-952b-8a2ddf46bd17)
   
 **Note:** Only one ship should have _isAI_ set to _false_. Otherwise the game becomes confused as to which ship is the player.  
 
@@ -61,7 +61,7 @@ B. Fill in the details as follows:
 - _name_: falcon (you can call it whatever you want really)  
 - _allegiance:_ rebel (the opposite of our player craft, by default ai ships will attack enemy ships unless told not to)  
   
-![image07](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/75037bc8-bc16-4336-9360-fabf935a7895)  
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/235949eb-176a-44cc-ab6e-07bb258c3957)
   
 **Note:** The default radius of the mission area is 15000m, meaning you can input a location value between -15000 and 15000 for all three axis  
 

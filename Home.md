@@ -22,7 +22,7 @@ Download the latest release on the main github page: https://github.com/MichaelE
   - Keyboard and Mouse Controls (Implemented)
   - X-Box Controller Controls (Implemented)
 
-### Mission Tutorials
+### Mission Editor Tutorials
   
 [1. Create a simple mission](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-1:-Create-A-Simple-Mission)  
 [2. Mission starting and ending](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-2:-Starting-and-ending-the-mission)

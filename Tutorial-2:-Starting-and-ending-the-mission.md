@@ -1,3 +1,5 @@
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/1a166566-8aca-4477-96e2-b7ce5b81f371)
+
 In this tutorial we'll create a start and an end to the mission we made in the first tutorial.
 
 In this mission we will learn how to
@@ -22,15 +24,15 @@ A. Now in the _Add Event Node_ window scroll down and add the _display mission b
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/62db478b-cfad-436a-9d25-22e2d71b16e1)
 
-**Note:** There are two conditions for an event to run, firstly it matches the players current location (Kessel), and secondly, the time designated has passed since the last node was run, i.e. if I have two event nodes, and the second node has a time value of 5, it will run five seconds after the previous node.
+**Note:** There are two conditions for an event to run, firstly if it matches the players current location (Kessel), and secondly, if the time designated has passed since the last node was run, i.e. if I have two event nodes, and the second node has a time value of 5, it will run five seconds after the previous node.
 
-B. Set the time on the _display mission briefing_ node to 0 because we want it to run before the mission starts
+B. Set the time on the _displaymissionbriefing_ node to 0 because we want it to run before the mission starts
 
-C. Set the location on the _display mission briefing_ node to _kessel_ (which is our player's current location).
+C. Set the location on the _displaymissionbriefing_ node to _kessel_ (which is our player's current location).
 
 D. Add the text below to the _briefing_ (or you can write your own mission briefing)
 
-A YT1300 transport has blasted its way out of Kessel Spaceport without clearance. The ship is suspected to be carrying spice. We need to set a strong example. If the ship doesn't stop, destroy it.
+> _A YT1300 transport has blasted its way out of Kessel Spaceport without clearance. The ship is suspected to be carrying spice. We need to set a strong example. If the ship doesn't stop, destroy it._
 
 E. Now click on the connection circle on the start event series node and drag it to the connection circle on the display mission briefing node.
 
@@ -46,7 +48,7 @@ A. Now in the _Add Event Node_ window scroll down and select the _if ship is act
 
 **Note:** This node checks whether the ship is active (i.e hasn't been destroyed) and returns true or false. You can use it check whether a ship has been destroyed or not. The node will also return false if the designated ship simply doesn't exist, has entered hyperspace, or simply been deactivated.
 
-B. Connect the _display mission briefing_ node to the _if ship is active_ node. This will cause the _if ship is active node_ to run after the _display mission briefing_ node.
+B. Connect the _displaymissionbriefing_ node to the _if ship is active_ node. This will cause the _ifshipisactivenode_ to run after the _displaymissionbriefing_ node.
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/b5f1c0e4-ec31-4b34-8999-bcfd9b9bf22f)
 
@@ -60,19 +62,19 @@ So grab the connection circle marked _true_ and drag it back to the same node's 
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/7a70b266-5bd4-4de6-990a-3cbfc691b6e4)
 
-E. We only want the game to run the check every few seconds (so as to not slow the game down) so in time write _2_
+E. We only want the game to run the check every few seconds (so as to not slow the game down) so in _time_ write _2_
 
 This means that if the designated ship is active, it will run the node again every two seconds until the ship is not active (i.e. has been destroyed).
 
 ### 4. If the ship has been destroyed tell the game to exit the mission
 
-A. Now in the _Add Event Node_ window scroll down and select the _exit mission_ node
+A. Now in the _Add Event Node_ window scroll down and select the _exitmission_ node
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/3911c6cf-e382-48d7-9531-3e28bcd1e0a9)
 
 B. Write in the _location_ as Kessel 
 
-C. Connect the connection circle marked _false_ on the _if ship is active_ node and drag it to the _exit mission_ node
+C. Connect the connection circle marked _false_ on the _ifshipisactive_ node and drag it to the _exitmission_ node
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/d313070f-8563-44f1-bf37-21fda33d2f7c)
 

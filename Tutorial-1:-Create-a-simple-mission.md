@@ -34,7 +34,7 @@ B. If the new node is overlapping the campaign node, you can click on it with th
 ![image04](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/b9709f12-f823-4f46-bd5f-c5c8954c11ef)  
 ![image05](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/f5c45d31-8185-4ce0-8cc4-285754856ecf)  
   
-C. Type in the name of your new location (it can be anything but we'll type in 'Alderaan') 
+C. Type in the name of your new location (we'll call it 'Kessel') 
   
 D. Change the _start here_ drop down box so that it says _true_. This tells the game that we want the player to start in this location. This is important for when a mission contains more than one location.  
 
@@ -42,7 +42,7 @@ D. Change the _start here_ drop down box so that it says _true_. This tells the 
 A. In the _Add New Event_ window select the node _preload_loadsingleship_. _Preload_ means that we want the game to load the ship before the mission starts, or before we enter a new location. 
   
 B. Fill in the details as follows:  
-- _Location:_ Alderaan (tells the game that we want to load the ship in this location)  
+- _Location:_ Kessel (tells the game that we want to load the ship in this location)  
 - _isAI:_ false (we want the ship to be controlled by the player not AI)  
 - _laser color:_ green (because Tie Fighters have green lasers)  
 - _run once:_ true (this should always be set to true for the player ship)  
@@ -55,7 +55,7 @@ B. Fill in the details as follows:
 A. In the _Add New Event_ window select the same node again _preload_loadsingleship_. 
   
 B. Fill in the details as follows:  
-- _Location:_ Alderaan (tells the game that we want to load the ship in the same location as the player craft)  
+- _Location:_ Kessel (tells the game that we want to load the ship in the same location as the player craft)  
 - _z:_ 5000 (we don't want the enemy ship to load on top of the player ship so move it 5000m on the z axis)  
 - _type:_ yt1300 (that's the millennium falcon in case your wondering)  
 - _name_: falcon (you can call it whatever you want really)  

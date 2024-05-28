@@ -2,6 +2,8 @@
 
 Open Galaxy is a X-Wing and Tie Fighter style space sim designed to be a platform for custom missions made by the community. 
 
+### General Information
+
 **Main Features**
 
   - X-Wing and Tie Fighter style ship combat (Implemented)

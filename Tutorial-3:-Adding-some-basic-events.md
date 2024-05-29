@@ -27,6 +27,6 @@ D. Now connect the _displaymissionbriefing_ to the _setshiptarget_ node and then
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/eb73b9f6-9e71-48de-b7d3-f5ba14b68e4e)
 
-You can now save your mission and play it, the falcon will not be automatically select two seconds after you start the mission.
+You can now save your mission and play it, the falcon will now be automatically select two seconds after you start the mission.
 
 Note: Selecting targets for the player isn't necessary but it can help orient them more quickly. You can also set the target for ai players.

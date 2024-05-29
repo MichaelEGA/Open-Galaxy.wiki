@@ -46,19 +46,23 @@ B. Connect the _displaymessage_ node between the _setshiptarget_ node and the _i
 
 You can now save your mission and play it. The message will be displayed five seconds after the previous node is run.
 
-### 2B. Add an Audio File to your message
+### 2B. Optional: Add an Audio File to your message
 
 A. Go back to the _displaymessage_ node and fill in the following details.
 > Audio File: Audio02
 > Internal File: false
 
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/1966dd8f-d28c-44ee-8570-e3e2a0b43794)
+
 B. In your file manager in Windows navigate to the following address: _C:\Users\micha\AppData\LocalLow\OGTeam\Open Galaxy\Custom Missions_
 
 <!-- markdownlint-disable-line --> C. Create a new folder with the name of your mission followed by '_audio' i.e. 'Tutorial Mission_audio'
   
-D. Add your audio file to the folder
-
-NOTE: Your audio file should be in .wav format and should have the same name that you wrote in the node, in this case 'Audio02'.
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/f5d3d7d7-d966-4570-83d8-4d7089dc045d)
+   
+D. Add your audio file to the folder  
+  
+**NOTE:** Your audio file should be in .wav format and should have the same name that you wrote in the node, in this case 'Audio02'.
 
 You can now save your mission and play it. The message will now play with audio.
 

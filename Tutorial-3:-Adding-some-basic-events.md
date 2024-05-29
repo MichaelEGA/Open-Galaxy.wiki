@@ -10,10 +10,10 @@ In this tutorial we'll learn how to:
 A. In the mission editor open the mission you made in the previous two tutorials
 
 B. Open the _Add Event Node_ window, scroll down, and add the _setshiptarget_ node. Fill in the details as follows:
-> Location: Kessel
-> Time: 2
-> Ship: Alpha
-> Target: falcon
+> Location: Kessel  
+> Time: 2  
+> Ship: Alpha  
+> Target: falcon  
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/01b05cea-7da4-4e2f-bf9c-8e2d68237948)
 

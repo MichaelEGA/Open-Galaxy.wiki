@@ -55,6 +55,8 @@ B. In your file manager in Windows navigate to the following address: _C:\Users\
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/f5d3d7d7-d966-4570-83d8-4d7089dc045d)
    
 D. Add your audio file to the folder  
+
+You can download a premade audio file here: https://file.io/GqrsW0vjEBF1
   
 **NOTE:** Your audio file should be in .wav format and should have the same name that you wrote in the node, in this case 'Audio01'.
 

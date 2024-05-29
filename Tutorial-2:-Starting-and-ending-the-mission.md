@@ -12,7 +12,7 @@ In this tutorial we will learn how to
 
 A. In the mission editor open the mission you made in the previous tutorial
 
-B. Open the _Add Event Node_ window and select _start event series_ and then click add node.
+B. Open the _Add Event Node_ window and select _starteventseries_ and then click add node.
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/286a65b7-87fc-4c21-b173-76867634e1c9)
 
@@ -20,7 +20,7 @@ B. Open the _Add Event Node_ window and select _start event series_ and then cli
 
 ### 2. Add a mission briefing
 
-A. Now in the _Add Event Node_ window scroll down and add the _display mission briefing_ node
+A. Now in the _Add Event Node_ window scroll down and add the _displaymissionbriefing_ node
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/62db478b-cfad-436a-9d25-22e2d71b16e1)
 

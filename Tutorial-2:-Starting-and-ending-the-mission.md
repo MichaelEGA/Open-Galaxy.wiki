@@ -2,7 +2,7 @@
 
 In this tutorial we'll create a start and an end to the mission we made in the first tutorial.
 
-In this mission we will learn how to
+In this tutorial we will learn how to
 - Start an event series
 - Add a mission briefing
 - Run a basic check to see if the enemy has been destroyed

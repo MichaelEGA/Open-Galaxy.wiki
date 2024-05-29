@@ -40,6 +40,26 @@ E. Now click on the connection circle on the start event series node and drag it
 
 You can now save your mission and play it. The mission will now start with the mission briefing you have created.
 
+### 2B. Optional: Add an Audio File to your mission briefing
+
+A. Go back to the _displaymessage_ node and fill in the following details.
+> Audio File: Audio01  
+> Internal File: false  
+
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/458fb6fa-7e0e-43e4-9477-7401d1752191)
+
+B. In your file manager in Windows navigate to the following address: _C:\Users\micha\AppData\LocalLow\OGTeam\Open Galaxy\Custom Missions_
+
+<!-- markdownlint-disable-line --> C. Create a new folder with the name of your mission followed by '_audio' i.e. 'Tutorial Mission_audio'
+  
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/f5d3d7d7-d966-4570-83d8-4d7089dc045d)
+   
+D. Add your audio file to the folder  
+  
+**NOTE:** Your audio file should be in .wav format and should have the same name that you wrote in the node, in this case 'Audio01'.
+
+You can now save your mission and play it. The briefing will now play with audio.
+
 ### 3. Check to see whether the enemy ship has been destroyed and exit the mission if it has been destroyed
 
 A. Now in the _Add Event Node_ window scroll down and select the _if ship is active_ node

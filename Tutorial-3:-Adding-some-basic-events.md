@@ -29,4 +29,4 @@ D. Now connect the _displaymissionbriefing_ to the _setshiptarget_ node and then
 
 You can now save your mission and play it, the falcon will now be automatically select two seconds after you start the mission.
 
-Note: Selecting targets for the player isn't necessary but it can help orient them more quickly. You can also set the target for ai players.
+**Note:** Selecting targets for the player isn't necessary but it can help orient them more quickly. You can also set the target for ai players.

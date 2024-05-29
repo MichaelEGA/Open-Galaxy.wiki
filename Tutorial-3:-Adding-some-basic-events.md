@@ -10,8 +10,8 @@ In this tutorial we'll learn how to:
 A. In the mission editor open the mission you made in the previous two tutorials
 
 B. Open the _Add Event Node_ window, scroll down, and add the _setshiptarget_ node. Fill in the details as follows:
-> Location: Kessel  
 > Time: 2  
+> Location: Kessel  
 > Ship: Alpha  
 > Target: falcon  
 
@@ -30,3 +30,39 @@ D. Now connect the _displaymissionbriefing_ to the _setshiptarget_ node and then
 You can now save your mission and play it, the falcon will now be automatically select two seconds after you start the mission.
 
 **Note:** Selecting targets for the player isn't necessary but it can help orient them more quickly. You can also set the target for ai players.
+
+### 2. Display a message
+
+A. Open the _Add Event Node_ window, scroll down, and add the _displaymessage_ node. Fill in the details as follows:
+> Time: 5  
+> Location: Kessel  
+> Message: YT-1300 Freighter, this is your first and final message, power down or be destroyed.  
+
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/2b0ff17d-2563-4821-9be5-8f71b4c37fd9)
+
+B. Connect the _displaymessage_ node between the _setshiptarget_ node and the _ifshipisactive_ node.
+
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/2c764174-b9ba-4c34-9594-a842809541bd)
+
+You can now save your mission and play it. The message will be displayed five seconds after the previous node is run.
+
+### 2B. Add an Audio File to your message
+
+A. Go back to the _displaymessage_ node and fill in the following details.
+> Audio File: Audio02
+> Internal File: false
+
+B. In your file manager in Windows navigate to the following address: _C:\Users\micha\AppData\LocalLow\OGTeam\Open Galaxy\Custom Missions_
+
+<!-- markdownlint-disable-line --> C. Create a new folder with the name of your mission followed by '_audio' i.e. 'Tutorial Mission_audio'
+  
+D. Add your audio file to the folder
+
+NOTE: Your audio file should be in .wav format and should have the same name that you wrote in the node, in this case 'Audio02'.
+
+You can now save your mission and play it. The message will now play with audio.
+
+
+
+
+

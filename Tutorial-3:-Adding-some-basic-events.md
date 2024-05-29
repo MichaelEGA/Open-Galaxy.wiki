@@ -5,7 +5,7 @@ In this tutorial we'll learn how to:
 - Display a message 
 - Make a ship jump out of hyperspace
 
-1. Set the target of the player ship
+### 1. Set the target of the player ship
 
 A. In the mission editor open the mission you made in the previous two tutorials
 

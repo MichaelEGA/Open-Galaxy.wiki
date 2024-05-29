@@ -54,7 +54,7 @@ A. Go back to the _displaymessage_ node and fill in the following details.
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/1966dd8f-d28c-44ee-8570-e3e2a0b43794)
 
-B. In your file manager in Windows navigate to the following address: _C:\Users\micha\AppData\LocalLow\OGTeam\Open Galaxy\Custom Missions_
+B. In your file manager in Windows navigate to the following address: _C:\Users\YOURWINDOWSUSERNAME\AppData\LocalLow\OGTeam\Open Galaxy\Custom Missions_
 
 <!-- markdownlint-disable-line --> C. Create a new folder with the name of your mission followed by '_audio' i.e. 'Tutorial Mission_audio'
   

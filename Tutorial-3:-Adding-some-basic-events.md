@@ -49,8 +49,8 @@ You can now save your mission and play it. The message will be displayed five se
 ### 2B. Optional: Add an Audio File to your message
 
 A. Go back to the _displaymessage_ node and fill in the following details.
-> Audio File: Audio02
-> Internal File: false
+> Audio File: Audio02  
+> Internal File: false  
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/1966dd8f-d28c-44ee-8570-e3e2a0b43794)
 

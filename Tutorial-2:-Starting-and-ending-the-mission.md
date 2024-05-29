@@ -42,7 +42,7 @@ You can now save your mission and play it. The mission will now start with the m
 
 ### 2B. Optional: Add an Audio File to your mission briefing
 
-A. Go back to the _displaymessage_ node and fill in the following details.
+A. Go back to the _displaymissionbriefing_ node and fill in the following details.
 > Audio File: Audio01  
 > Internal File: false  
 

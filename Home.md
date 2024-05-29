@@ -25,5 +25,5 @@ Download the latest release on the main github page: https://github.com/MichaelE
 ### Mission Editor Tutorials
   
 [1. Create a simple mission](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-1:-Create-A-Simple-Mission)  
-[2. Starting and Ending the Mission](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-2:-Starting-and-ending-the-mission)
-[2. Adding some basic events](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-3:-Adding-some-basic-events)
+[2. Starting and Ending the Mission](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-2:-Starting-and-ending-the-mission)  
+[2. Adding some basic events](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-3:-Adding-some-basic-events)  

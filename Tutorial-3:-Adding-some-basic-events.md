@@ -1,15 +1,17 @@
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/c90ad5c3-4b82-43a8-b08b-c301dd3400f8)
+  
 Our mission now has a start and end, in this tutorial we'll start adding some basic events so that the mission has a bit of narrative.
-
-In this tutorial we'll learn how to:
-- Set the target of the player ship
+  
+In this tutorial we'll learn how to:  
+- Set the target of the player ship  
 - Display a message 
-- Make a ship jump out of hyperspace
+- Make a ship jump out of hyperspace  
 
 ### 1. Set the target of the player ship
-
-A. In the mission editor open the mission you made in the previous two tutorials
-
-B. Open the _Add Event Node_ window, scroll down, and add the _setshiptarget_ node. Fill in the details as follows:
+  
+A. In the mission editor open the mission you made in the previous two tutorials  
+  
+B. Open the _Add Event Node_ window, scroll down, and add the _setshiptarget_ node. Fill in the details as follows:  
 > Time: 2  
 > Location: Kessel  
 > Ship: Alpha  
@@ -68,7 +70,34 @@ You can download a premade audio file here: https://file.io/APOF3egvopHC
 
 You can now save your mission and play it. The message will now play with audio.
 
+### 3. Make a ship jump out of hyperspace
+  
+A. Open the _Add Event Node_ window, scroll down, and add the _loadsingleship_ node. Fill in the details as follows:
+> Time: 5  
+> Location: Kessel 
+> x: 2000  
+> y: 0  
+> z: 0  
+> xRot: 0  
+> yRot: 0  
+> zRot: 0  
+> type: stardestroyer 
+> name: Corrupter  
+> allegiance: imperial  
+> cargo: no cargo  
+> exiting: true  
+> isAI: true  
+> laser color: green  
+  
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/66b007d4-c64c-4ed3-984a-9280c20c6aee)
 
+By setting _exiting_ to true we tell the game that we want the ship to jump out of hyperspace and not just appear.
 
+B. Now connect the node between the _ifshipisactive_ node and the _exitmission_ node
 
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/a90d20c3-4e5c-4872-9d1a-52f207f6ce73)
+
+This means the ship will jump out of hyperspace 5 seconds before the mission ends.
+
+You can now save your mission and play it. 
 

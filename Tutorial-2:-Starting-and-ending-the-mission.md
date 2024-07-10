@@ -1,4 +1,4 @@
-![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/1a166566-8aca-4477-96e2-b7ce5b81f371)
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/919dce82-7b78-40d9-a5e1-9224b52d5a79)
 
 In this tutorial we'll create a start and an end to the mission we made in the first tutorial.
 

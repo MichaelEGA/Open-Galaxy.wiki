@@ -1,4 +1,4 @@
-![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/19110598-afbe-4b4e-9e95-b5202d2c74cf)
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/7abc3a7b-1486-4275-bc6c-544c719abb52)
 
 In this tutorial we'll create a simple mission where a tie fighter (controlled by the player) attacks the Millennium Falcon controlled by ai.
 

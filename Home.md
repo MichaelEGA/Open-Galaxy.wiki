@@ -1,6 +1,6 @@
 # Welcome to the Open-Galaxy wiki!  
 
-![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/f45debe5-456f-43ee-bb52-7f7884671b9f)
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/2ec28e0d-a822-4ce3-96fd-70eb57009143)
 
 ### General Information
 

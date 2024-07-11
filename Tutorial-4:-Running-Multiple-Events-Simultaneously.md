@@ -42,6 +42,6 @@ E. Connect the _next event 1_ output to the _loadsingleship_ node and the _next 
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/b3e9c941-3e91-4a2c-bfb8-188d676a9352)
 
-You can now save your mission and play it. What's the difference? The star destroyer will now load regardless of whether the falcon has been destroyed or not. 
+You can now save your mission and play it. What's the difference? The star destroyer will now load regardless of whether the falcon has been destroyed or not, and the game will exit the mission when the falcon is destroyed regardless of whether the star destroyer has jumped in or not.
 
 **Note:** This can be helpful if you want to run a check to see if a ship has been destroyed, but also want the events of the mission to continue.

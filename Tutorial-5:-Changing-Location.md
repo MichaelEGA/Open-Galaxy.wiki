@@ -1,3 +1,5 @@
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/339e0df3-9cb0-403e-8a46-00abf7b2ce88)  
+
 In this tutorial we'll get the player ship to jump from one location to another.
 
 In this tutorial we'll learn how to:
@@ -13,19 +15,19 @@ In this tutorial we'll learn how to:
 A. For this tutorial we're going to make a new mission, if you already have a mission open in the mission editor, you can select _file -> new_ to create a fresh graph, otherwise if you've just opened the mission editor it should already be blank.
 
 B. Add the _campaigninformation_ node and fill in the following information
-- Campaign: Tutorials
+> - Campaign: Tutorials
   
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/31c457b7-0f04-44ab-862c-407f045b650c)  
   
 ### 2. Create Two Locations
 
 A. Now we want to make two locations for the mission, so add two _createlocation_ nodes. Make the first location _Tatooine_ and the second location _Alderaan_  
-  
-- _Location:_ Tatooine  
-- _Start Here:_ true  
-  
-- Location: Alderaan  
-- Start Here: false  
+
+> - _Location:_ Tatooine  
+> - _Start Here:_ true  
+
+> - _Location:_ Alderaan  
+> - _Start Here:_ false  
   
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/a23d001e-ddc6-49ce-bab1-60efad3bd310)
 
@@ -39,35 +41,35 @@ By setting _Start Here_ to true on Tatooine we're telling the game we want the p
 
 A. Now we want the skybox to look different in both locations so add two _preload setskybox_ nodes. And input the following details
   
-- Location: Tatooine  
-- mode: space_nebula01  
-- stars: true  
+> - _Location:_ Tatooine
+> - _mode:_ space_nebula01  
+> - _stars:_ true  
 
-- Location: Alderaan  
-- mode: space_nebula02  
-- stars: true  
+> - _Location:_ Alderaan  
+> - _mode:_ space_nebula02  
+> - _stars:_ true  
   
-![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/4335e321-5c60-4eac-960b-7d5ae83a3c40)
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/f9236360-fcd4-428f-89c6-36884fcd4813)
 
 **Note:** A preload function always loads before the player enters that location. You tend to use preload functions for any static objects that help set the scene (skybox, planets, buoys) or ships that will always be present in a location and won't be destroyed. It is also used for loading the player ship.
 
 B. Now we want two planets in both locations that are different. So add two _preload planet_ nodes. And then input the following details:
 
-- Location: Tatooine
-- distance: 50
-- planet: Desert01 (or whatever you want)
-- clouds: none
-- atmosphere: orange01
-- rings: none
+> - _Location:_ Tatooine
+> - _distance:_ 50
+> - _planet:_ Desert01 (or whatever you want)
+> - _clouds:_ none
+> - _atmosphere:_ orange01
+> - _rings:_ none
 
-- Location: Alderaan
-- distance: 50
-- planet: habitable01 (or whatever you want)
-- clouds: clouds01
-- atmosphere: blue01
-- rings: none
+> - _Location:_ Alderaan
+> - _distance:_ 50
+> - _planet:_ habitable01 (or whatever you want)
+> - _clouds:_ clouds01
+> - _atmosphere:_ blue01
+> - _rings:_ none
 
-![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/e78b6c1b-6c59-4508-bf92-9de86dd89942)
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/cd6f2fc2-077e-420c-af4e-f83d37966138)
 
 ### 3B. Load an asteroid field instead of a planet for Alderaan
 
@@ -75,9 +77,9 @@ You can load planets and asteroid fields at the same time. But for movie authent
 
 A. Remove the _preload loadplanet_ node for Alderaan and create instead a _preload asteroidfield_ node. And then fill in the details as follows.
   
-- _Location:_ Alderaan  
-- _number:_ 1000
-- _preference:_ large 
+> - _Location:_ Alderaan  
+> - _number:_ 1000
+> - _preference:_ large 
   
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/e51d63f7-b894-4707-9261-a01373760596)
   
@@ -87,35 +89,35 @@ Now you will have an asteroid field where there should have been a planet!
 
 A. Now we need to create two nav buoys, one for Alderaan and on for Tatooine, so add two _preload loadsingleship_ nodes. And fill in the details as follows:
 
-- Location: Tatooine  
-- z: 5000  
-- type: navbuoy  
-- name: b11  
-- allegiance: independent  
-- exiting: false  
-- isAI: true  
-- run once: false  
+> - _Location:_ Tatooine  
+> - _z:_ 5000  
+> - _type:_ navbuoy  
+> - _name:_ b11  
+> - _allegiance:_ independent  
+> - _exiting:_ false  
+> - _isAI:_ true  
+> - _run once:_ false  
 
-- Location: Alderaan  
-- z: -5000  
-- type: navbuoy  
-- name: b12  
-- allegiance: independent  
-- exiting: false  
-- isAI: true  
-- run once: false  
+> - _Location:_ Alderaan  
+> - _z:_ -5000  
+> - _type:_ navbuoy  
+> - _name:_ b12  
+> - _allegiance:_ independent  
+> - _exiting:_ false  
+> - _isAI:_ true  
+> - _run once:_ false  
 
-![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/dc3583d8-74b9-461c-95d6-3575df970a0c)
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/e69ae037-e92a-4763-b8d3-577bf96ebf55)
 
 B. Now we need to create the player ship. So add another _preload loadsingleship_ node.
 
-- Location: Tatooine  
-- type: z95headhunter  
-- name: Alpha01 
-- allegiance: rebel  
-- exiting: false  
-- isAI: false  
-- run once: true 
+> - _Location:_ Tatooine  
+> - _type:_ z95headhunter  
+> - _name:_ Alpha01 
+> - _allegiance:_ rebel  
+> - _exiting:_ false  
+> - _isAI:_ false  
+> - _run once:_ true 
   
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/2fcbeed9-1168-4bf8-aa26-2e2772d64e9e)
 
@@ -127,11 +129,11 @@ Now we want to repeatedly check the distance between the player and the navbuoy.
 
 A. So first of all, add a _starteventseries_ node. And then add a _ifshipislessthandistancetoothership_ node. And link them together. Then fill in the details as follows.  
   
-- Time: 2
-- Location: Tatooine  
-- shipA: Alpha01  
-- shipB: B11  
-- is less than: 1000  
+> -  _Time:_ 2
+> -  _Location:_ Tatooine  
+> -  _shipA:_ Alpha01  
+> -  _shipB:_ B11  
+> -  _is less than:_ 1000  
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/abec15df-1196-4c37-a07a-df1fdf1ffe5f)
 
@@ -145,9 +147,11 @@ B. Now if our is not less than 1000 meters to the buoy we want it to run the che
 
 A. Add a _changelocation_ node and link it to the true output of the _ifshipislessthan_ node. And then fill in the details as follows.
   
-- Time: 0  
-- Location: Tatooine 
-- Jump to: Alderaan  
+> - _Time:_ 0  
+> - _Location:_ Tatooine 
+> - _Jump to:_ Alderaan  
+
+![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/4cf563ca-bac3-462a-8957-2c8a2fb98ce7)
 
 **Note:** You can also define the rotation and position of the ship when it comes out of hyperspace.  
   

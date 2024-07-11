@@ -20,7 +20,7 @@ C. Disconnect your _ifshipisactive_ node from the display message node and conne
 
 You can now save your mission and play it and it should feel exactly the same as before, but there is a difference. The game will now exit the mission as soon as the falcon has been destroyed, regardless of whether the events in the first series are complete or not.
 
-You can add as many _starteventseries_ as you want. They can be useful for adding background activity to your mission that you want to keep out the main mission event series, such as commercial traffic jumping in and out the system.
+**Note:** You can add as many _starteventseries_ as you want. They can be useful for adding background activity to your mission that you want to keep out the main mission event series, such as commercial traffic jumping in and out the system.
 
 But there is another way to create new event series that may be more useful.
 
@@ -42,4 +42,6 @@ E. Connect the _next event 1_ output to the _loadsingleship_ node and the _next 
 
 ![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/b3e9c941-3e91-4a2c-bfb8-188d676a9352)
 
-You can now save your mission and play it. What's the difference? The star destroyer will now load regardless of whether the falcon has been destroyed or not. This can be helpful if you want to run a check to see if a ship has been destroyed, but also want the events of the mission to continue.
+You can now save your mission and play it. What's the difference? The star destroyer will now load regardless of whether the falcon has been destroyed or not. 
+
+**Note:** This can be helpful if you want to run a check to see if a ship has been destroyed, but also want the events of the mission to continue.

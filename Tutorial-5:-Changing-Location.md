@@ -6,7 +6,7 @@ In this tutorial we'll learn how to:
 - Create a new mission
 - Create two locations
 - Preload the skybox and planets for two different locations
-- Optional: Preload asteroids  
+- Preload asteroids (Optional) 
 - Preload the player ship and nav buoys
 - Check distance between two objects
 - Make the player ship jump from one location to another

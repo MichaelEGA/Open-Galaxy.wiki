@@ -57,9 +57,9 @@ A. Add the node _preload-loadmultipleshipsonground_. This node will check where 
 
 ![image](https://github.com/user-attachments/assets/482fee51-36b2-496d-b6a0-1f6084614796)
 
-This will load four _gr75transports_ over the terrain.
+This will load four _gr75transports_ at a height of 100m over the terrain.
 
-B. Now we need to load the player ship. Unfortunately, the _preload-loasingleshiponground_ node doesn't exist yet. So we'll just have to guess the correct the height and hope we're right! Add a _preload-loadsingleship_ node and fill in the following details.
+B. Now we need to load the player ship. Unfortunately, the _preload-loasingleshiponground_ node doesn't exist yet. So we'll just have to use the normal node and guess the correct the height and hope we're right! Add a _preload-loadsingleship_ node and fill in the following details.
 > - Location: Hoth
 > - y: 1000
 > - type: snowspeeder

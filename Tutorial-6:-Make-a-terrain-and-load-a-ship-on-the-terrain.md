@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/eb458da9-f24f-4c55-99b6-2638027fbc91)
+
 In this tutorial we'll create a terrain with a snowy texture and load some ships over the terrain.
 
 In this tutorial we'll learn how to:

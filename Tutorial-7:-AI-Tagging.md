@@ -65,8 +65,8 @@ B. We want to change the behaviour of the Tie Bombers so that they attack the fr
 
 - _singletorpedo_ means that the bombers will only use one torpedo at a time, if the ship runs out of torpedos or just doesn't have them it will default to lasers.  
 - _strafewithdraw_ means that the bombers will fire at their target from a distance and then withdraw again when they get too close until they again reach the optimal distance to attack. This is the ideal attack method when attacking a large ship.  
-- _targetallpreferlarge_ means that the bomber will select an enemy largeship (capital ship or freighter) as their target, and will only select smaller enemy ships when there are no more enemy largeships. If you want the bombers to attack a specific largeship (or smallship) you will need to use the - _setshiptarget_ node.  
+- _targetallpreferlarge_ means that the bomber will select an enemy largeship (capital ship or freighter) as their target, and will only select smaller enemy ships when there are no more enemy largeships. If you want the bombers to attack a specific largeship (or smallship) you will need to use the _setshiptarget_ node.  
   
-*Note:** If we only wanted to affect one bomber we would set the name of the node to that particular bomber... We loaded 4 bombers and called them Alpha so we know that there will be four bombers with the names Alpha01, Alpha02, Alpha03, and Alpha04 in the scene.
+*Note:** If we only wanted to affect one bomber we would set the name of the node to that particular bomber. We loaded 4 bombers and called them Alpha so we know that there will be four bombers with the names Alpha01, Alpha02, Alpha03, and Alpha04 in the scene.
 
-Now we've created a mission where the aim is for the player to defend the four transports from the attack Tie Bombers. You may want to now add some dialogue, a mission briefing, and an ending to the mission.
+Now we've created a mission where the aim is for the player to defend the four transports from the attack Tie Bombers. You can save it and play it or you may want to now add some dialogue, a mission briefing, and an ending to the mission.

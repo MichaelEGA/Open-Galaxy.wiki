@@ -30,3 +30,4 @@ Download the latest release on the main github page: https://github.com/MichaelE
 [4. Running multiple events simultaneously](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-4:-Running-Multiple-Events-Simultaneously)  
 [5. Changing Location](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-5:-Changing-Location)  
 [6. Make a Terrain](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-6:-Make-a-terrain-and-load-a-ship-on-the-terrain)  
+[7. AI Tagging](https://github.com/MichaelEGA/Open-Galaxy/wiki/Tutorial-7:-AI-Tagging)  

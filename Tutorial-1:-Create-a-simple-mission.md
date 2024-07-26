@@ -93,4 +93,7 @@ B. In your file manager in Windows navigate to the following address: _C:\Users\
    
 D. Paste your file in the folder 
 
-You can now run the game and your campaign should appear with your thumbnail
+You can now run the game and your campaign should appear with your thumbnail  
+  
+![image](https://github.com/user-attachments/assets/548a03c5-e73e-46f2-9ebb-df447748e6a8)
+

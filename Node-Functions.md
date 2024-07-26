@@ -2,26 +2,6 @@
 
 Below is a list of all the available node functions in the mission editor.
 
-### Add AI Tag to Large Ship      
-    
-This node adds an AI Tag (command) to a large ship. It does not work with small ships.   
-    
-**Extra Information**     
-- If your not sure if a ship is a largeship or smallship check the wiki. /n   
-- The following tags are added to the largeship when first loaded: 'nospeed', 'fireweapons', 'norotation'.     
-- A large ship is any ship that cannot be controlled by the player i.e.  bulk freighters, corvettes, and stardestroyers are large ships but the tie fighter, x-wing, millenium falcon, and shuttles are not.     
-- This function will affect any ship whose name contains the designated string.   
-
-### Add AI Tag to Small Ship      
-    
-This node adds an AI Tag (command) to a small ship. It does not work with large ships.   
-    
-**Extra Information**     
-- If your not sure if a ship is a smallship or largeship check the wiki. /n   
-- The following tags are added to the smallship when first loaded: 'threequarterspeed', 'singlelaser', 'lowaccuracy', 'chasewithdraw', 'resetenergylevels', 'targetallprefsmall'.     
-- A small ship is any ship that can (theoretically) be controlled by the player i.e. the tie fighter, x-wing, millenium falcon, and shuttles are small ships but the bulk freighters, corvettes, and stardestroyers are not.     
-- This function will affect any ship whose name contains the designated string.   
-
 ### Activate Hyperspace      
     
 This node causes a ship or ships to jump to hyperspace   
@@ -44,6 +24,26 @@ This node causes the designated ship to dock with the target ship
 - Movement speed is the speed with which the ship moves into position.     
 - When docking the while will always rotate BEFORE it moves into position     
 - When disengaging from docking only there is not rotation and the rotation speed value is not used.   
+
+### Add AI Tag to Large Ship      
+    
+This node adds an AI Tag (command) to a large ship. It does not work with small ships.   
+    
+**Extra Information**     
+- If your not sure if a ship is a largeship or smallship check the wiki. /n   
+- The following tags are added to the largeship when first loaded: 'nospeed', 'fireweapons', 'norotation'.     
+- A large ship is any ship that cannot be controlled by the player i.e.  bulk freighters, corvettes, and stardestroyers are large ships but the tie fighter, x-wing, millenium falcon, and shuttles are not.     
+- This function will affect any ship whose name contains the designated string.   
+
+### Add AI Tag to Small Ship      
+    
+This node adds an AI Tag (command) to a small ship. It does not work with large ships.   
+    
+**Extra Information**     
+- If your not sure if a ship is a smallship or largeship check the wiki. /n   
+- The following tags are added to the smallship when first loaded: 'threequarterspeed', 'singlelaser', 'lowaccuracy', 'chasewithdraw', 'resetenergylevels', 'targetallprefsmall'.     
+- A small ship is any ship that can (theoretically) be controlled by the player i.e. the tie fighter, x-wing, millenium falcon, and shuttles are small ships but the bulk freighters, corvettes, and stardestroyers are not.     
+- This function will affect any ship whose name contains the designated string.   
 
 ### Campaign Information  
   

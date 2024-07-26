@@ -1,18 +1,6 @@
 ![image](https://github.com/user-attachments/assets/5b2831c1-da34-4c1e-9193-9d50cf1baa94)
 
-Below is a list of all the available node functions in the mission editor.
-
-### Activate Hyperspace      
-    
-This node causes a ship or ships to jump to hyperspace   
-    
-**Extra Information**     
-- When activated the ship will jump out of the scene and be deactivated.     
-- This node should only be used on non-player ships     
-- For making the player jump to hyperspace use the 'change location' node.     
-- If you want the ship to 'return' you will need to load a new ship with the same name and parameters.     
-- This function will affect any ship whose name contains the designated string.     
-- If the location is left as 'none' the node will run regardless of location.   
+Below is a list of all the available node functions in the mission editor. 
 
 ### Activate Docking      
     
@@ -24,6 +12,18 @@ This node causes the designated ship to dock with the target ship
 - Movement speed is the speed with which the ship moves into position.     
 - When docking the while will always rotate BEFORE it moves into position     
 - When disengaging from docking only there is not rotation and the rotation speed value is not used.   
+
+### Activate Hyperspace      
+    
+This node causes a ship or ships to jump to hyperspace   
+    
+**Extra Information**     
+- When activated the ship will jump out of the scene and be deactivated.     
+- This node should only be used on non-player ships     
+- For making the player jump to hyperspace use the 'change location' node.     
+- If you want the ship to 'return' you will need to load a new ship with the same name and parameters.     
+- This function will affect any ship whose name contains the designated string.     
+- If the location is left as 'none' the node will run regardless of location.  
 
 ### Add AI Tag to Large Ship      
     

@@ -1,153 +1,3 @@
-### Custom Node  
-  
-Use this node to access a custom mission function that has no node.
-  
-### Campaign Information  
-  
-This is used to define the campaign information that will appear in the menu before the mission is loaded.  
-
-**Extra Information**
-- The mission will be included in a list of missions which share the same campaign name.  
-- This missions will be organised by their file names alphabetically and numerically.  
-- This node does not need to be linked to any others. OG will automatically search for and run this node when making the game's menu.  
-- The campaign information should be the same for each mission, or there should be one mission with the information and the rest should says 'none' or blank.  
-- The image file is the image associated with the campaign. Make sure that this is either the same for all missions, or there is one mission with the file name and the rest say 'none' or a left blank. The image should be in the same folder as the custom mission files.  
-
-### Create Location      
-  
-This creates a new location in the mission. At least one location is needed.
-    
-**Extra Information**     
-- If the location is not found (or you leave the location as *none*) OG will load a random location     
-- Look for a list of all avaible locations linked on the OG Github page.     
-- This node does not need to be linked to any others. OG will automatically search for and run this event.   
-
-### Pre-Load Asteroids      
-    
-This node loads asteroids in the scene.     
-    
-**Extra Information**     
-- The X,Y,Z values set the centre of the asteroid field.     
-- Number: the number of asteroids.     
-- Type: selects the type of asteroids/debris to load.     
-- Width, Height, Length set the bounds in which the asteroids will be loaded     
-- MinSize and Maxsize are the minimum and maximum possible scale of the generated asteroids.     
-- MinSize and Maxsize are the minimum and maximum possible scale of the generated asteroids.     
-- Preferene and Percentage: sets the percent to which the generator should prioritise a certain size of asteroid. This is use to create a variegated asteroid field with features rather than a uniform field.     
-- Seed: allows you to generate the same field each time, by typing in the same seed number and setting the same values.     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
-
-### Pre-Load Planet      
-   
-This event tells the scene to load the planet that is at the location defined in the loadscene event.     
-   
-**Extra Information**     
-- Remove this node if you want to load a scene without a planet... i.e. Alderaan     
-- No data is need for this event. OG simply looks to see if it is there or not.     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
-
-### Pre-Load Planet      
-    
-This event tells the scene to load the terrain with the selected heightmap and material.     
-    
-**Extra Information**     
-- Remove this node if you want to load a scene without a terrain     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
-
-### Pre-Load Multiple Ships      
-    
-This node loads multiple ships of the same type     
-    
-**Extra Information**     
-- The name of the ship will automatically be inumerated i.e. Alpha will become Alpha01, the next ship Alpha02 and so on     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.     
-- If you write 'random' or 'randomise' for the cargo the game will automatically randomise the ships cargo using preset list     
-- For pattern rectanglehorizontal or retangleVertical the shipsPerLine value must be atleast two. If it is less than this the game will automatically change it to 2.     
-- Pattern: rectanglehorizontal uses with and length. Height is ignored.     
-- Pattern: rectanglevertical uses width and height. Length is ignored.     
-- Pattern: arrowhorizontal uses with and length. Height is ignored.     
-- Pattern: arrowhorizontalinverted uses with and length. Height is ignored.     
-- Pattern: linehorizontallongways uses length. Width and height are ignored.     
-- Pattern: linehorizontalsideways uses width. Height and length are ignored.     
-- Pattern: linevertical uses height. Width and length are ignored.     
-- Pattern: randominsidecube uses width, length, height.   
-
-### Pre-Load Multiple Ships on Ground      
-    
-This loads multiple ships on ground, usually turrets, but can also be used to place normal ships as well     
-    
-**Extra Information**     
-- The name of the ship will automatically be inumerated i.e. Alpha will become Alpha01, the next ship Alpha02 and so on     
-- For this node to work you need to also use the load terrain event node.     
-- You can force the function to load without hitting a tile by using the 'if raycast fails still load function'.     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
-
-### Pre-Load Single Ship      
-   
-This node loads a single ship     
-   
-**Extra Information**     
-- If you write 'random' or 'randomise' for the cargo the game will automatically randomise the ships cargo using preset list     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
-
-### Pre-Load Single Ship on Ground      
-   
-This node loads a single ship on the ground    
-   
-**Extra Information**     
-- For this node to work you need to also use the load terrain event node.     
-- You can force the function to load without hitting a tile by using the 'if raycast fails still load function'.     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
-
-### Pre-Load Set Galaxy Location      
-   
-This sets the moves the starfield camera to the designated location in the starfield     
-   
-**Extra Information**     
-- You can simply type in the name of the planet where you want scene to be i.e. 'Alderaan' and the game will automatically supply the correct location or you can manually enter the coordinates.      
-- If you use the 'search' mode you don't need to enter any coordinates. Open Galaxy will autmotically supply the correct coordinates if the planet exists.     
-- The galaxy is 15000 units by width, 15000 units by length, and 15000 units by height. So the coordinates you enter will need to be smaller than this.     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
-
-### Pre-Load Set Hud Colour      
-   
-Sets the colour parts of the Hud using a html colour code beginning with # i.e. The default colour is #ff0000 (red).     
-   
-**Extra Information**     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.    
-
-### Pre-Load Set Scene Radius      
-   
-This sets how far players can fly from the center of the scene before they are turned around     
-   
-**Extra Information**     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
-
-### Pre-Load Set Skybox      
-   
-This sets the sky to the designated skybox and can toggle the star field on and off.     
-   
-**Extra Information**     
-- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
-
-### Start Event Series      
-   
-This is the first node in an event series. OG looks for this node to tell it which event to run first.     
-   
-**Extra Information**     
-- All standard event nodes must be linked in a chain beginning with this a 'startevenseries' node to run.     
-- You can have as many event series as you want.     
-- This node is particulary helpful for creating different series of events for primary and secondary objectives.     
-- This node is not required for pre-event nodes.   
-
-### Split Event Series      
-   
-This is splits an event series into two, three, or four new event series     
-   
-**Extra Information**     
-- This node is particulary helpful when you want several events to occur concurrently in response to a specific event.     
-- You can have as many event series as you want.   
-
 ### Add AI Tag to Large Ship      
     
 This node adds an AI Tag (command) to a large ship. It does not work with small ships.   
@@ -191,6 +41,17 @@ This node causes the designated ship to dock with the target ship
 - When docking the while will always rotate BEFORE it moves into position     
 - When disengaging from docking only there is not rotation and the rotation speed value is not used.   
 
+### Campaign Information  
+  
+This is used to define the campaign information that will appear in the menu before the mission is loaded.  
+
+**Extra Information**
+- The mission will be included in a list of missions which share the same campaign name.  
+- This missions will be organised by their file names alphabetically and numerically.  
+- This node does not need to be linked to any others. OG will automatically search for and run this node when making the game's menu.  
+- The campaign information should be the same for each mission, or there should be one mission with the information and the rest should says 'none' or blank.  
+- The image file is the image associated with the campaign. Make sure that this is either the same for all missions, or there is one mission with the file name and the rest say 'none' or a left blank. The image should be in the same folder as the custom mission files.  
+
 ### Change Location      
     
 This node unloads the current location and loads a new one while simulating a hyperspace jump   
@@ -198,6 +59,19 @@ This node unloads the current location and loads a new one while simulating a hy
 **Extra Information**     
 - You can only jump to locations you have created in the mission using the 'create location' node. The game will abort changing location if it can't the location.      
 - If the location is left as 'none' the node will run regardless of location.   
+
+### Custom Node  
+  
+Use this node to access a custom mission function that has no node.
+
+### Create Location      
+  
+This creates a new location in the mission. At least one location is needed.
+    
+**Extra Information**     
+- If the location is not found (or you leave the location as *none*) OG will load a random location     
+- Look for a list of all avaible locations linked on the OG Github page.     
+- This node does not need to be linked to any others. OG will automatically search for and run this event.   
 
 ### Display Large Mission Then Exit      
    
@@ -428,6 +302,114 @@ This function plays the selected track on repeat.
 - Select none if you want the music to fade out.     
 - If the location is left as 'none' the node will run regardless of location.   
 
+### Pre-Load Asteroids      
+    
+This node loads asteroids in the scene.     
+    
+**Extra Information**     
+- The X,Y,Z values set the centre of the asteroid field.     
+- Number: the number of asteroids.     
+- Type: selects the type of asteroids/debris to load.     
+- Width, Height, Length set the bounds in which the asteroids will be loaded     
+- MinSize and Maxsize are the minimum and maximum possible scale of the generated asteroids.     
+- MinSize and Maxsize are the minimum and maximum possible scale of the generated asteroids.     
+- Preferene and Percentage: sets the percent to which the generator should prioritise a certain size of asteroid. This is use to create a variegated asteroid field with features rather than a uniform field.     
+- Seed: allows you to generate the same field each time, by typing in the same seed number and setting the same values.     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
+
+### Pre-Load Planet      
+   
+This event tells the scene to load the planet that is at the location defined in the loadscene event.     
+   
+**Extra Information**     
+- Remove this node if you want to load a scene without a planet... i.e. Alderaan     
+- No data is need for this event. OG simply looks to see if it is there or not.     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
+
+### Pre-Load Planet      
+    
+This event tells the scene to load the terrain with the selected heightmap and material.     
+    
+**Extra Information**     
+- Remove this node if you want to load a scene without a terrain     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
+
+### Pre-Load Multiple Ships      
+    
+This node loads multiple ships of the same type     
+    
+**Extra Information**     
+- The name of the ship will automatically be inumerated i.e. Alpha will become Alpha01, the next ship Alpha02 and so on     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.     
+- If you write 'random' or 'randomise' for the cargo the game will automatically randomise the ships cargo using preset list     
+- For pattern rectanglehorizontal or retangleVertical the shipsPerLine value must be atleast two. If it is less than this the game will automatically change it to 2.     
+- Pattern: rectanglehorizontal uses with and length. Height is ignored.     
+- Pattern: rectanglevertical uses width and height. Length is ignored.     
+- Pattern: arrowhorizontal uses with and length. Height is ignored.     
+- Pattern: arrowhorizontalinverted uses with and length. Height is ignored.     
+- Pattern: linehorizontallongways uses length. Width and height are ignored.     
+- Pattern: linehorizontalsideways uses width. Height and length are ignored.     
+- Pattern: linevertical uses height. Width and length are ignored.     
+- Pattern: randominsidecube uses width, length, height.   
+
+### Pre-Load Multiple Ships on Ground      
+    
+This loads multiple ships on ground, usually turrets, but can also be used to place normal ships as well     
+    
+**Extra Information**     
+- The name of the ship will automatically be inumerated i.e. Alpha will become Alpha01, the next ship Alpha02 and so on     
+- For this node to work you need to also use the load terrain event node.     
+- You can force the function to load without hitting a tile by using the 'if raycast fails still load function'.     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
+
+### Pre-Load Single Ship      
+   
+This node loads a single ship     
+   
+**Extra Information**     
+- If you write 'random' or 'randomise' for the cargo the game will automatically randomise the ships cargo using preset list     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
+
+### Pre-Load Single Ship on Ground      
+   
+This node loads a single ship on the ground    
+   
+**Extra Information**     
+- For this node to work you need to also use the load terrain event node.     
+- You can force the function to load without hitting a tile by using the 'if raycast fails still load function'.     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
+
+### Pre-Load Set Galaxy Location      
+   
+This sets the moves the starfield camera to the designated location in the starfield     
+   
+**Extra Information**     
+- You can simply type in the name of the planet where you want scene to be i.e. 'Alderaan' and the game will automatically supply the correct location or you can manually enter the coordinates.      
+- If you use the 'search' mode you don't need to enter any coordinates. Open Galaxy will autmotically supply the correct coordinates if the planet exists.     
+- The galaxy is 15000 units by width, 15000 units by length, and 15000 units by height. So the coordinates you enter will need to be smaller than this.     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
+
+### Pre-Load Set Hud Colour      
+   
+Sets the colour parts of the Hud using a html colour code beginning with # i.e. The default colour is #ff0000 (red).     
+   
+**Extra Information**     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.    
+
+### Pre-Load Set Scene Radius      
+   
+This sets how far players can fly from the center of the scene before they are turned around     
+   
+**Extra Information**     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
+
+### Pre-Load Set Skybox      
+   
+This sets the sky to the designated skybox and can toggle the star field on and off.     
+   
+**Extra Information**     
+- Preload events do not need to be linked to any other events. OG will search for and run them in the correct order when loading a location.   
+
 ### Set Cargo      
    
 This function sets the ships cargo.     
@@ -536,4 +518,22 @@ Allows you to set the position of the ships waypoint
 - You can check a ships distance to its waypoint using the 'ifshipislessthandistancetowaypoint' function.     
 - You can direct an ai ship to fly toward its waypoint by setting the ai override to 'movetowaypoint'.     
 - This function will affect any ship whose name contains the designated string.     
-- If the location is left as 'none' the node will run regardless of location.   
+- If the location is left as 'none' the node will run regardless of location.
+
+### Split Event Series      
+   
+This is splits an event series into two, three, or four new event series     
+   
+**Extra Information**     
+- This node is particulary helpful when you want several events to occur concurrently in response to a specific event.     
+- You can have as many event series as you want. 
+
+### Start Event Series      
+   
+This is the first node in an event series. OG looks for this node to tell it which event to run first.     
+   
+**Extra Information**     
+- All standard event nodes must be linked in a chain beginning with this a 'startevenseries' node to run.     
+- You can have as many event series as you want.     
+- This node is particulary helpful for creating different series of events for primary and secondary objectives.     
+- This node is not required for pre-event nodes.     

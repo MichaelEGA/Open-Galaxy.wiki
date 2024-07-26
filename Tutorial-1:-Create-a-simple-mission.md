@@ -9,6 +9,7 @@ In this tutorial we will learn how to:
 - Create a player ship
 - Create an enemy ship
 - Save our mission
+- Optional: Add a thumbnail image to our campaign
 
 ### 1. Create a new campaign
 A. In the mission editor open the _Add New Event_ Window. (Events -> Add New Event)  
@@ -82,4 +83,14 @@ D. Your campaign and mission should appear on the main screen ready to play. Hav
   
 ![Image11](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/4657bc3d-f84d-40c0-a3bc-2e8d033cce35)  
 
+### 5B. Optional: Make a thumbnail image for you campaign
 
+A. Make an image for your thumbnail in whatever image editor you use, make the width resolution 1024 and the height resolution 512, and save it with the name of your campaign.
+
+Note: The image file must match exactly the name of your campaign including upper and lower case letters.
+
+B. In your file manager in Windows navigate to the following address: _C:\Users\YOURWINDOWSUSERNAME\AppData\LocalLow\OGTeam\Open Galaxy\Custom Missions_
+   
+D. Paste your file in the folder 
+
+You can now run the game and your campaign should appear with your thumbnail

@@ -5,6 +5,7 @@ In this tutorial we'll create a start and an end to the mission we made in the f
 In this tutorial we will learn how to
 - Start an event series
 - Add a mission briefing
+- Optional: Add an audio file to the mission briefing
 - Run a basic check to see if the enemy has been destroyed
 - End the mission and return the game to the main menu
 

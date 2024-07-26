@@ -22,7 +22,7 @@ Download the latest release on the main github page: https://github.com/MichaelE
   - Keyboard and Mouse Controls (Implemented)
   - X-Box Controller Controls (Implemented)
 
-### Controls
+**Controls**
 - Mouse Steers  
 - A-D roll left and right  
 - W-S speeds up and slows down  
@@ -33,6 +33,7 @@ Download the latest release on the main github page: https://github.com/MichaelE
 - Up, down, left, and right control energy management  
 - Left Mouse fires weapons  
 - Right Mouse matches speed  
+- Scan a target by selecting it and then moving close  
 
 ### Mission Editor Information
 [Node Functions](https://github.com/MichaelEGA/Open-Galaxy/wiki/Node-Functions)  

@@ -1,5 +1,7 @@
-Below is a list of all ships and their current ratings in Open Galaxy
-
+![image](https://github.com/user-attachments/assets/9ab5f5ed-962d-48a7-a56b-2c65e74c7430)
+  
+Below is a list of all ships and their current ratings in Open Galaxy  
+  
 ### type: "arc170"  	
 prefab: "arc"  
 cockpitPrefab:: "none"  

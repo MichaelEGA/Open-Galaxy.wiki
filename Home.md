@@ -22,6 +22,18 @@ Download the latest release on the main github page: https://github.com/MichaelE
   - Keyboard and Mouse Controls (Implemented)
   - X-Box Controller Controls (Implemented)
 
+### Controls
+- Mouse Steers  
+- A-D roll left and right  
+- W-S speeds up and slows down  
+- TAB toggles weapons if more than one type is available  
+- CAPS toggles weapon linking (i.e. fire one laser at a time, or two at time, or all at once)  
+- R selects next target  
+- F selects next enemy target if available  
+- Up, down, left, and right control energy management  
+- Left Mouse fires weapons  
+- Right Mouse matches speed  
+
 ### Mission Editor Information
 [Node Functions](https://github.com/MichaelEGA/Open-Galaxy/wiki/Node-Functions)  
 [Ship Ratings](https://github.com/MichaelEGA/Open-Galaxy/wiki/Ship-Ratings)  

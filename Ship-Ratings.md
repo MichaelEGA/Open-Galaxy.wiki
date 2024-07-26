@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/9ab5f5ed-962d-48a7-a56b-2c65e74c7430)
+![image](https://github.com/user-attachments/assets/5afe8ee7-fe0d-4dd4-a86d-f3580ba62cac)
   
 Below is a list of all ships and their current ratings in Open Galaxy  
   

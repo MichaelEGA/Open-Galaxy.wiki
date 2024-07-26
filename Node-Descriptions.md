@@ -1,3 +1,7 @@
+![image](https://github.com/user-attachments/assets/5b2831c1-da34-4c1e-9193-9d50cf1baa94)
+
+Below is a list of all the available node functions in the mission editor.
+
 ### Add AI Tag to Large Ship      
     
 This node adds an AI Tag (command) to a large ship. It does not work with small ships.   

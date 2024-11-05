@@ -6,7 +6,39 @@ In this tutorial we'll learn how to:
 - Make a set of ships attack with Torpedoes
 - Make a set of ships prefer to attack large ships over small ships.
 
-### 1. Add enemy ships
+### 1. Add Transports and Ships
+
+A. Add the node _preload-loadmultipleships_.
+> Time: 5
+> Location: Hoth
+> x: 0
+> y: 0
+> z: 0
+> xRot: 0
+> yRot: 0
+> zRot: 0
+> type: gr75transport
+> allegiance: rebel
+> number: 4
+> shipsperline: 2
+
+This will load four _gr75transports_
+
+B. Now we need to load the player ship.
+> Time: 5
+> Location: Hoth 
+> x: 0
+> y: 0
+> z: 1000
+> xRot: 0
+> yRot: 0
+> zRot: 0
+> type: xwing
+> allegiance: rebel
+> number: 4
+> shipsperline: 2
+
+### 2. Add enemy ships
 
 A. Open up the previous mission we made in tutorial 6
 
@@ -18,12 +50,16 @@ B. Add a new _starteventseries_ node and then add a _loadmultipleshipsonground_ 
 
 C. Fill in the following details on the _loadmultipleshipsonground_ node.
 > Time: 15  
-> Location: Hoth  
-> x: 5000  
+> Location: Hoth 
+> x: 0
+> y: 0
+> z: -5000
+> xRot: 0
+> yRot: 0
+> zRot: 0 
 > type: tiebomber  
 > name: Beta  
 > number: 4  
-> above ground: 100  
 > ships per line: 2  
 > laser color: green  
 
@@ -33,7 +69,7 @@ This will now cause 4 Tie Bombers to load, 15 seconds after the mission starts, 
 
 **Note:** When we load multiple ships the game will automatically inumerate the name of the ship, i.e. if you call your ships Alpha, then the first ship will be called Alpha01, the second Alpha02, etc.
 
-### 2. Change names of freighters and player ship
+### 3. Change names of freighters and player ship
 
 A. Change the name of the player ship from Alpha to Rogue01.
 
@@ -45,7 +81,7 @@ B. Change the name of the freighters from Alpha to Transport.
 
 You can now save your mission and play it. The Tie Bombers will appear after 15 seconds, they will attack the player and the freighters with lasers.
 
-### 3. Make the Tie Bombers attack the freighters with Torpedos
+### 4. Make the Tie Bombers attack the freighters with Torpedos
 
 A. Add an _addaitagtosmallship_ node and connect it to the _loadmultipleshipsonground_.
 

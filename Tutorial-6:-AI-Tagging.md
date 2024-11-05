@@ -9,34 +9,34 @@ In this tutorial we'll learn how to:
 ### 1. Add Transports and Ships
 
 A. Add the node _preload-loadmultipleships_.
-> Time: 5
-> Location: Hoth
-> x: 0
-> y: 0
-> z: 0
-> xRot: 0
-> yRot: 0
-> zRot: 0
-> type: gr75transport
-> allegiance: rebel
-> number: 4
-> shipsperline: 2
+> Time: 5  
+> Location: Hoth  
+> x: 0  
+> y: 0  
+> z: 0  
+> xRot: 0  
+> yRot: 0  
+> zRot: 0  
+> type: gr75transport  
+> allegiance: rebel  
+> number: 4  
+> shipsperline: 2  
 
 This will load four _gr75transports_
 
 B. Now we need to load the player ship.
-> Time: 5
-> Location: Hoth 
-> x: 0
-> y: 0
-> z: 1000
-> xRot: 0
-> yRot: 0
-> zRot: 0
-> type: xwing
-> allegiance: rebel
-> number: 4
-> shipsperline: 2
+> Time: 5  
+> Location: Hoth   
+> x: 0  
+> y: 0  
+> z: 1000  
+> xRot: 0  
+> yRot: 0  
+> zRot: 0  
+> type: xwing  
+> allegiance: rebel  
+> number: 4  
+> shipsperline: 2  
 
 ### 2. Add enemy ships
 

@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/58a24bc7-d660-4a96-b245-5c995ac8badc)
+![image](https://github.com/user-attachments/assets/459e54cb-e7c7-43e9-b42f-73dc7e176272)
 
 In this tutorial we'll learn about adding ai tags to different ai ships to control their behaviour.
 

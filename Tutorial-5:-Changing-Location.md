@@ -1,4 +1,4 @@
-![image](https://github.com/MichaelEGA/Open-Galaxy/assets/67586167/339e0df3-9cb0-403e-8a46-00abf7b2ce88)  
+![image](https://github.com/user-attachments/assets/1b1474a8-4dac-491d-8b14-d7a2a0822a03)
 
 In this tutorial we'll get the player ship to jump from one location to another.
 

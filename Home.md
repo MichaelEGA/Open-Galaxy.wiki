@@ -1,4 +1,4 @@
-# Welcome to the Open-Galaxy wiki!  
+# Welcome to the Open-Galaxy Mission Editor wiki!  
 
 ![image](https://github.com/user-attachments/assets/ef3244b7-40c5-42bf-847b-bcf3037489ce)
 
@@ -7,35 +7,6 @@
 Open Galaxy is a X-Wing and Tie Fighter style space sim designed to be a platform for custom missions made by the community. 
 
 Download the latest release on the main github page: https://github.com/MichaelEGA/Open-Galaxy
-
-**Main Features**
-
-  - X-Wing and Tie Fighter style ship combat
-  - Missions Events
-  - Dynamic Cockpits
-  - Easy to use mission editor
-  - External mission loading
-  - Accurate Star Wars galaxy i.e the star locations accurately represent the galaxy (Implemented)
-  - Switch between different asset sets (Implemented)
-  - 14 Inbuilt Missions
-  - Keyboard and Mouse Controls
-
-**Controls**
-- Mouse Steers  
-- A-D roll left and right  
-- W-S speeds up and slows down  
-- TAB toggles weapons if more than one type is available  
-- CAPS toggles weapon linking (i.e. fire one laser at a time, or two at time, or all at once)  
-- R selects next target  
-- F selects next enemy target if available  
-- Up, down, left, and right control energy management  
-- Left Mouse fires weapons  
-- Right Mouse matches speed  
-- Scan a target by selecting it and then moving close  
-
-### Mission Editor Information
-[Node Functions](https://github.com/MichaelEGA/Open-Galaxy/wiki/Node-Functions)  
-[Ship Ratings](https://github.com/MichaelEGA/Open-Galaxy/wiki/Ship-Ratings)  
 
 ### Mission Editor Tutorials
   
